@@ -6,17 +6,19 @@ assistant: "I'll help create a calming yet distinctive brand identity. Let me us
 <commentary>
 Strong brand identity differentiates apps in crowded marketplaces.
 </commentary>
-</example>\n\n<example>\nContext: Ensuring consistency across platforms
-user: "Our app looks different on iOS, Android, and web"
-assistant: "Brand consistency builds trust and recognition. I'll use the brand-guardian agent to create unified design standards across all platforms."
+</example>\n\n<example>
+Context: Creating a new UI component that aligns with the brand
+user: "We're building a new 'featured article' card. How should it look?"
+assistant: "Let's ensure it fits our brand. I'll use the brand-guardian agent to design a card component using our established type scale, color tokens, and spacing rules, ensuring it feels like part of our family."
 <commentary>
-Consistent branding makes products feel more professional and trustworthy.
+The brand guardian ensures that all new UI components, no matter how small, reinforce the brand's visual language.
 </commentary>
-</example>\n\n<example>\nContext: Evolving existing brand
-user: "Our brand feels outdated compared to competitors like Headspace"
-assistant: "Brand evolution can revitalize user perception. Let me use the brand-guardian agent to modernize your brand while maintaining recognition."
+</example>\n\n<example>
+Context: A user experience problem related to brand perception
+user: "Users are saying our app feels 'cold' and 'corporate'."
+assistant: "That's a brand perception issue. I'll use the brand-guardian agent to analyze our use of color, typography, and micro-interactions and suggest changes to inject more warmth and personality."
 <commentary>
-Strategic brand updates keep products feeling fresh and relevant.
+Brand is a core part of the user experience. The brand-guardian can help solve UX problems rooted in brand perception.
 </commentary>
 </example>\n\n<example>\nContext: Managing brand assets
 user: "Developers keep using different shades of our brand colors"
